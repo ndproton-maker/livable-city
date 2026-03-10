@@ -1,9 +1,9 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { City } from '@/types/city';
-import { fetchCityByName, fetchCities, getCityRank/api';
+import { fetchCityByName, fetchCities, getCityRank } from '@/lib/api';
 
-interface Props } from '@/lib {
+interface Props {
   params: { name: string };
 }
 

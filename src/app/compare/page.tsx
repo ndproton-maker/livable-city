@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, use } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { City } from '@/types/city';
@@ -19,7 +19,6 @@ const METRICS = [
 ];
 
 export default function ComparePage({ searchParams }: { searchParams: { cities?: string } }) {
-  const params = use(searchParams);
   const [cities, setCities] = useState<City[]>([]);
   const [allCities, setAllCities] = useState<City[]>([]);
   const [loading, setLoading] = useState(true);
@@ -32,7 +31,7 @@ export default function ComparePage({ searchParams }: { searchParams: { cities?:
     const all = await fetchCities();
     setAllCities(all);
 
-    const cityNames = params.cities?.split(',') || [];
+    const cityNames = searchParams.cities?.split(',') || [];
     const selectedCities: City[] = [];
     
     for (const name of cityNames) {
