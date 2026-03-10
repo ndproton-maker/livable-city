@@ -3,7 +3,7 @@ import "./globals.css";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Livability Index - Find the Most Livable Cities",
+  title: "Nayan's Pilot Project - Livability Index",
   description: "Discover and compare the most livable cities around the world based on quality of life, cost of living, safety, and more.",
 };
 
@@ -18,7 +18,7 @@ export default function RootLayout({
         <header className="bg-slate-900 text-white">
           <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
             <Link href="/" className="text-xl font-bold">
-              Livability Index
+              Nayan's Pilot Project - Livability Index
             </Link>
             <div className="flex gap-6">
               <Link href="/" className="hover:text-slate-300 transition">
